@@ -1,2 +1,2 @@
-# relative-humidity
-relative humidity experiment using ADAM5000 chassis for 6 thermocouples
+# adam5000-thermocouple-logger
+Thermocouple logger using Adam5000 series DAQ modules 
