@@ -211,21 +211,23 @@
 				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/main-thermocouple-logger</Property>
-				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{89F9AC92-6C9C-4725-A670-B45228639F86}</Property>
-				<Property Name="Bld_version.build" Type="Int">2</Property>
+				<Property Name="Bld_version.build" Type="Int">3</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">thermo-logger.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../builds/NI_AB_PROJECTNAME/main-thermocouple-logger/thermo-logger.exe</Property>
+				<Property Name="Destination[0].path" Type="Path">../builds/thermo-logger.exe</Property>
+				<Property Name="Destination[0].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
 				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
-				<Property Name="Destination[1].path" Type="Path">../builds/NI_AB_PROJECTNAME/main-thermocouple-logger/data</Property>
+				<Property Name="Destination[1].path" Type="Path">../builds/data</Property>
+				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/therm-log.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{1D7BE46B-C934-4C17-873D-B8C88AAB8DBD}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{342059C3-BE8E-430F-B50B-BC6B119FA322}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/main-thermocouple-logger.vi</Property>
@@ -239,46 +241,6 @@
 				<Property Name="TgtF_productName" Type="Str">main-thermocouple-logger</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{5E871DFD-1255-41A3-AADA-D801867215A8}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">thermo-logger.exe</Property>
-				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
-			</Item>
-			<Item Name="main-thermocouple-logger2" Type="EXE">
-				<Property Name="App_copyErrors" Type="Bool">true</Property>
-				<Property Name="App_INI_aliasGUID" Type="Str">{9A499605-CD18-4C8D-80AD-9AD6A51E49BC}</Property>
-				<Property Name="App_INI_GUID" Type="Str">{32E32902-F4CA-4DD9-B1BB-233EAF01369A}</Property>
-				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
-				<Property Name="App_serverType" Type="Int">0</Property>
-				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
-				<Property Name="Bld_buildCacheID" Type="Str">{3C31DE1A-68B9-4DEF-8341-360E6E080471}</Property>
-				<Property Name="Bld_buildSpecName" Type="Str">main-thermocouple-logger2</Property>
-				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
-				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
-				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/main-thermocouple-logger2</Property>
-				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
-				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
-				<Property Name="Bld_previewCacheID" Type="Str">{55864302-4D9B-4A40-B89C-B21419558824}</Property>
-				<Property Name="Bld_version.major" Type="Int">1</Property>
-				<Property Name="Destination[0].destName" Type="Str">Application.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../builds/NI_AB_PROJECTNAME/main-thermocouple-logger2/Application.exe</Property>
-				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
-				<Property Name="Destination[0].type" Type="Str">App</Property>
-				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
-				<Property Name="Destination[1].path" Type="Path">../builds/NI_AB_PROJECTNAME/main-thermocouple-logger2/data</Property>
-				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{1D7BE46B-C934-4C17-873D-B8C88AAB8DBD}</Property>
-				<Property Name="Source[0].type" Type="Str">Container</Property>
-				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[1].itemID" Type="Ref">/My Computer/main-thermocouple-logger.vi</Property>
-				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
-				<Property Name="Source[1].type" Type="Str">VI</Property>
-				<Property Name="SourceCount" Type="Int">2</Property>
-				<Property Name="TgtF_companyName" Type="Str">The University of Edinburgh King's Buildings Campus</Property>
-				<Property Name="TgtF_fileDescription" Type="Str">main-thermocouple-logger2</Property>
-				<Property Name="TgtF_internalName" Type="Str">main-thermocouple-logger2</Property>
-				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2026 The University of Edinburgh King's Buildings Campus</Property>
-				<Property Name="TgtF_productName" Type="Str">main-thermocouple-logger2</Property>
-				<Property Name="TgtF_targetfileGUID" Type="Str">{5C3BA2C8-7C46-46DD-8973-EA525DD7E2E6}</Property>
-				<Property Name="TgtF_targetfileName" Type="Str">Application.exe</Property>
 				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 			<Item Name="Thermocouple-Logger" Type="EXE">
